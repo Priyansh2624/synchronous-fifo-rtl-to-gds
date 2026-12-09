@@ -1,0 +1,8 @@
+{
+  "DESIGN_NAME": "sync_fifo",
+  "VERILOG_FILES": [
+    "dir::rtl/fifo.v"
+  ],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 10
+}
